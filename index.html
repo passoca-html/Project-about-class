@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎓 T R A B A L H O </title>
+    
+    <style>
+        body{
+            margin: 0;
+
+        }
+
+        button{
+            width: 200px;
+            height: 200px;
+            border-radius: 45px;
+            border-width: 6px;
+            border-color: darkgray;
+        }
+
+        .text-1{
+            font-size: 26px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #secret{
+            width: 1px;
+            height: 1px;
+            border: none
+        }
+
+        #btn0{
+            background: url(chads/loading.gif) center;
+            background-size: contain;
+
+        }
+
+        #btn1{
+            background: url(distros/win11.jpeg) center;
+            background-size: contain;
+        }
+
+        #btn2{
+            background: url(distros/win10.jpeg) center;
+            background-size: contain;
+        }
+
+        #btn3{
+            background: url(distros/win7.jpeg) center no-repeat;
+            background-size: contain;
+        }
+
+        #btn4{
+            background: url(distros/mint.jpeg) center;
+            background-size: contain;
+        }
+
+        #btn5{
+            background: url(distros/kali.jpeg) center;
+            background-size: contain;
+        }
+
+        #btn6{
+            background: url(distros/gentoo.jpeg) center no-repeat;
+            background-size: contain;
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <button id="secret" onclick="document.getElementById('img-pri')
+        .src='img/roblox/roblox-nuggets.gif'">
+    </button>
+
+    <!--texto principal-->
+    <center>
+        <p class="text-1">
+            Selecione qual sistema operacional (SO) você usa, e veja seu esteriótipo:
+        </p>
+
+    </center>
+
+    <!--img inicial-->
+    <center>
+        <img id="img-pri" src="chads/wojak.jfif" width="350px">
+    </center>
+
+    <br/><br/><br/><br/><br/>
+
+    <!--botoes e js.-->
+    <center>
+        <!--home-->
+        <button id="btn0" onclick="document.getElementById('img-pri')
+        .src='chads/wojak.jfif'"></button>
+
+        <!--windows 11-->
+        <button id="btn1" onclick="document.getElementById('img-pri')
+        .src='chads/patrick.jpeg'"></button>
+
+        <!--windows 10-->
+        <button id="btn2" onclick="document.getElementById('img-pri')
+        .src='chads/macaco-e-leao.jpeg'"></button>
+
+        <!--windows 7-->
+        <button id="btn3" onclick="document.getElementById('img-pri')
+        .src='chads/velho.jpeg'"></button>
+
+        <!--linux mint-->
+        <button id="btn4" onclick="document.getElementById('img-pri')
+        .src='chads/npc.jpeg'"></button>
+
+        <!--kali linux-->
+        <button id="btn5" onclick="document.getElementById('img-pri')
+        .src='chads/hacker-xd.jpeg'"></button>
+
+        <!--gentoo linux-->
+        <button id="btn6" onclick="document.getElementById('img-pri')
+        .src='chads/genio-abismal.jpeg'"></button>
+    </center>
+
+</body>
+</html>
